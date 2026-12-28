@@ -1,0 +1,39 @@
+:root {
+  color-scheme: light dark;
+  --page: #FBF6EC; --surface: #FFFDF8; --ink: #14231F; --ink2: #4A5A57;
+  --line: #DDD5C4; --accent: #1D5C54; --todo-bg: #FFE08A; --todo-ink: #3A2600;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #0F1918; --surface: #1B2927; --ink: #EDF2EF; --ink2: #A7B8B2;
+    --line: #2B3C39; --accent: #F0BE84;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--page); color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", Meiryo, sans-serif;
+  font-size: 1rem; line-height: 1.85; overflow-wrap: anywhere; line-break: strict;
+}
+header, main, footer { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
+header { padding-top: 1.25rem; font-size: .9375rem; }
+main { padding-top: 1rem; padding-bottom: 2.5rem; }
+h1 { margin: .5rem 0 1.75rem; font-size: 1.625rem; line-height: 1.45; color: var(--accent); }
+h2 { margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--line); font-size: 1.1875rem; line-height: 1.5; }
+h3 { margin: 1.75rem 0 .5rem; font-size: 1.0625rem; line-height: 1.5; }
+p { margin: 0 0 1rem; }
+ul, ol { margin: 0 0 1rem; padding-left: 1.5rem; }
+li { margin-bottom: .5rem; }
+a { color: var(--accent); text-underline-offset: .2em; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+table { width: 100%; table-layout: fixed; border-collapse: collapse; background: var(--surface); border: 1px solid var(--line); }
+th, td { padding: .75rem .625rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { font-size: .9375rem; }
+th:first-child { width: 28%; }
+.links { list-style: none; padding: 0; }
+.links a { display: block; padding: .875rem 1rem; background: var(--surface); border: 1px solid var(--line); border-radius: .75rem; font-weight: 600; }
+.todo { background: var(--todo-bg); color: var(--todo-ink); font-weight: 700; padding: .1em .3em; }
+footer { padding-top: 1.25rem; padding-bottom: 3rem; border-top: 1px solid var(--line); color: var(--ink2); font-size: .9375rem; }
+footer ul { list-style: none; padding: 0; }
+@media print { body { background: #fff; color: #000; } header, footer { display: none; } }
